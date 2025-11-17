@@ -1,0 +1,9 @@
+[package]
+name = "app_x"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+btccl = { path = "../../.." }
+config_y = { path = "../config_y" }
+
